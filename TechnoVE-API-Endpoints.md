@@ -3,7 +3,7 @@ Here's a list of the different API endpoint the charging station has to offer.
 ## `GET` /station/get/info
 Returns the information about the current status of the charging station.
 Example output:
-```
+```jsonc
 {
   "voltageIn": 240,
   "voltageOut": 0,
@@ -15,8 +15,8 @@ Example output:
   "auto_charge": true,
   "highChargePeriodActive": false,
   "normalPeriodActive": false,
-  "maxChargePourcentage": 0.9, # Does nothing, might not be implemented
-  "isBatteryProtected": false, # Does nothing, might not be implemented
+  "maxChargePourcentage": 0.9, // Does nothing, might not be implemented
+  "isBatteryProtected": false, // Does nothing, might not be implemented
   "inSharingMode": true,
   "energySession": 22.04,
   "energyTotal": 7814,
@@ -46,7 +46,7 @@ This is a non exhaustive list of known statuses:
 Gets a list of past charging statistics. It has detailed statistics for the last 3 months and monthly statistics for each years the station has been active.
 
 Example result:
-```
+```jsonc
 {
   "detailedStatistics": "1719803075,1719848081,0.09\n1720047662,1720109751,20.09\n",
   "lastMonthDetailedStatistics": "1717215538,1717265256,6.14\n1717282920,1717289192,12.83\n1717292372,1717355588,34.97\n",
@@ -90,7 +90,7 @@ This probably has an equivalent POST method, but it has not been investigated ye
 Get some logs from the charging station.
 
 Example result:
-```
+```jsonc
 {
   "networkLogs": "Reconnection worked, connected to network : wifi_ssid(192.168.1.10)(18-7-2024 14h51);Deconnecte du reseau wifi_ssid(18-7-2024 13h24);Reconnection worked, connected to network : wifi_ssid(192.168.1.10)(17-7-2024 15h47);"
 }
@@ -100,7 +100,7 @@ Example result:
 Get a list of all available wifi access point that the station can detect, sorted by rssi.
 
 Example result:
-```
+```jsonc
 {
   "networks": [
     {
@@ -118,7 +118,7 @@ Example result:
       "bssid": "00:00:00:00:00:00",
       "rssi": -83
     },
-    [...]
+    // [...]
   ]
 }
 ```
