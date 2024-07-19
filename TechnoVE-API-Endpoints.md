@@ -161,7 +161,7 @@ Example output:
   "stations": [
     {
       "id": "00:00:00:00:00:00", // MAC address of the other station
-      "ip": "192.168.1.10",
+      "ip": "192.168.1.11",
       "name": "Station_2",
       "current": 0,
       "configuredMaxCurrent": 24,
@@ -175,7 +175,7 @@ Example output:
     },
     {
       "id": "00:00:00:00:00:00", // MAC address of this station
-      "ip": "192.168.1.11",
+      "ip": "192.168.1.10",
       "name": "Station_1",
       "current": 0,
       "configuredMaxCurrent": 24,
@@ -190,10 +190,42 @@ Example output:
   ]
 }
 ```
-## /station/partage/set/config
+
+## `GET` /station/control/start
+Start charging the currently plugged in vehicle. If no vehicle is plugged in, the next vehicle to be plugged in will start charging right away.
+
+> [!NOTE]  
+> This does nothing when automatic charging mode is enabled.
+
+## `GET` /station/control/stop
+Stop charging the currently plugged in vehicle. 
+
+> [!NOTE]  
+> This does not work when automatic charging mode is enabled. If called, it will stop the charging but then restart almost immediately.
+
+## `POST` /station/partage/set/config
+Set the power sharing config. This has to be set on multiple stations at the same time with the same values.
+
+Request body:
+```jsonc
+{
+  // GUID has to match between all the stations sharing power.
+  "partageUuid": "90e6f807-82a8-4101-9db1-877f48361040",
+  "partageName": "Mon partage",
+  "configuredMaxCurrent": 24,
+  "stations": [
+    {
+      "uuid": "00:00:00:00:00:00", // MAC address of the station
+      "name": "Station_1", 
+      "ipAddress": "192.168.1.10",
+      "configuredMaxCurrent": 24,
+      "maxCurrent": 32
+    }
+  ]
+}
+```
+
 ## `POST` /station/update 
 ## `POST` /station/schedule/high/activate 
 ## `POST` /station/set/automatic
-## `GET` /station/control/stop
-## `GET` /station/control/start
 ## `POST` /station/control/partage
