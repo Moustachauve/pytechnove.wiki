@@ -228,4 +228,16 @@ Request body:
 ## `POST` /station/update 
 ## `POST` /station/schedule/high/activate 
 ## `POST` /station/set/automatic
+Enables or disables the automatic charging mode.
+
+Request body:
+```jsonc
+{" activated": true}
+```
+
 ## `POST` /station/control/partage
+
+Request body:
+```jsonc
+{" stationNumber": 1, "current":48.0}
+```
