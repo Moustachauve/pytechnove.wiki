@@ -1,6 +1,6 @@
 Here's a list of the different API endpoint the charging station has to offer.
 
-## /station/get/info `GET`
+## `GET` /station/get/info
 Returns the information about the current status of the charging station.
 Example output:
 ```
@@ -42,7 +42,7 @@ This is a non exhaustive list of known statuses:
 - 83: out of the activation period
 - 84: in high charge period
 
-## /station/get/statistic `GET`
+## `GET` /station/get/statistic
 Gets a list of past charging statistics. It has detailed statistics for the last 3 months and monthly statistics for each years the station has been active.
 
 Example result:
@@ -76,12 +76,12 @@ For `detailedStatistics`, `lastMonthDetailedStatistics` and `secondLastMonthDeta
 The values are comma separated and each entry is separated by a `\n`.
 The stop timestamp will be 0 for the currently active session.
 
-## /station/get/current/correcting/ratio `GET`
+## `GET` /station/get/current/correcting/ratio
 Get the ratio set to correct the power measurement's accuracy.
 
 This probably has an equivalent POST method, but it has not been investigated yet.
 
-## /station/get/ntp/server `GET`
+## `GET` /station/get/ntp/server
 Get the NTP server address used.
 
 This probably has an equivalent POST method, but it has not been investigated yet.
@@ -92,8 +92,8 @@ This probably has an equivalent POST method, but it has not been investigated ye
 ## /station/partage/get/config
 ## /station/partage/set/config
 ## /station/update `POST`
-## /station/schedule/high/activate `POST`
-## /station/set/automatic `POST`
+## `POST` /station/schedule/high/activate 
+## `POST` /station/set/automatic
 ## /station/control/stop
 ## /station/control/start
-## /station/control/partage `POST`
+## `POST` /station/control/partage
