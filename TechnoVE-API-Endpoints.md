@@ -77,7 +77,7 @@ The values are comma separated and each entry is separated by a `\n`.
 The stop timestamp will be 0 for the currently active session.
 
 ## `GET` /station/get/current/correcting/ratio
-Get the ratio set to correct the power measurement's accuracy.
+Gets the ratio set to correct the power measurement's accuracy.
 
 Example output:
 ```jsonc
@@ -89,7 +89,7 @@ Example output:
 This probably has an equivalent POST method, but it has not been investigated yet.
 
 ## `GET` /station/get/ntp/server
-Get the NTP server address used.
+Gets the NTP server address used.
 
 Example output:
 ```jsonc
@@ -102,7 +102,7 @@ Example output:
 This probably has an equivalent POST method, but it has not been investigated yet.
 
 ## `GET` /station/network/get/logs
-Get some logs from the charging station.
+Gets some logs from the charging station.
 
 Example result:
 ```jsonc
@@ -112,7 +112,7 @@ Example result:
 ```
 
 ## `GET` /station/network/list
-Get a list of all available wifi access point that the station can detect, sorted by rssi.
+Gets a list of all available wifi access point that the station can detect, sorted by rssi.
 
 Example result:
 ```jsonc
@@ -138,7 +138,7 @@ Example result:
 }
 ```
 ## `GET` /station/get/schedule
-Get details related to the configured schedule for high charge period and activation period.
+Gets details related to the configured schedule for high charge period and activation period.
 
 Example output:
 ```jsonc
@@ -151,7 +151,7 @@ Example output:
 ```
 
 ## `GET` /station/partage/get/config
-Get information about the current power sharing configuration
+Gets information about the current power sharing configuration
 
 Example output:
 ```jsonc
@@ -192,19 +192,19 @@ Example output:
 ```
 
 ## `GET` /station/control/start
-Start charging the currently plugged in vehicle. If no vehicle is plugged in, the next vehicle to be plugged in will start charging right away.
+Starts charging the currently plugged in vehicle. If no vehicle is plugged in, the next vehicle to be plugged in will start charging right away.
 
 > [!NOTE]  
 > This does nothing when automatic charging mode is enabled.
 
 ## `GET` /station/control/stop
-Stop charging the currently plugged in vehicle. 
+Stops charging the currently plugged in vehicle. 
 
 > [!NOTE]  
 > This does not work when automatic charging mode is enabled. If called, it will stop the charging but then restart almost immediately.
 
 ## `POST` /station/partage/set/config
-Set the power sharing config. This has to be set on multiple stations at the same time with the same values.
+Sets the power sharing config. This has to be set on multiple stations at the same time with the same values.
 
 Request body:
 ```jsonc
