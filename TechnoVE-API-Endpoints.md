@@ -137,12 +137,63 @@ Example result:
   ]
 }
 ```
-## /station/get/schedule
-## /station/partage/get/config
+## `GET` /station/get/schedule
+Get details related to the configured schedule for high charge period and activation period.
+
+Example output:
+```jsonc
+{
+  "highPeriods": "sh=5:sm=50:eh=10:em=10:w=1-2-3-4-5-6-0;sh=16:sm=50:eh=22:em=10:w=1-2-3-4-5-6-0;sh=21:sm=0:eh=23:em=59:w=1-2-3-4-5-6-0;sh=0:sm=0:eh=1:em=0:w=1-2-3-4-5-6-0;sh=10:sm=0:eh=12:em=1:w=1-2-3-4-5-6-0;",
+  "activationPeriods": "",
+  "isActivationOn": false,
+  "isHighOn": false
+}
+```
+
+## `GET` /station/partage/get/config
+Get information about the current power sharing configuration
+
+Example output:
+```jsonc
+{
+  "name": "Mon partage",
+  "uuid": "90e6f807-82a8-4101-9db1-877f48361040",
+  "stations": [
+    {
+      "id": "00:00:00:00:00:00", // MAC address of the other station
+      "ip": "192.168.1.10",
+      "name": "Station_2",
+      "current": 0,
+      "configuredMaxCurrent": 24,
+      "tempMaxCurrent": 48,
+      "maxCurrent": 48,
+      "isConnected": true,
+      "isCharging": true,
+      "isProcessing": false,
+      "isVehiculeConnected": true,
+      "isAutomatic": true
+    },
+    {
+      "id": "00:00:00:00:00:00", // MAC address of this station
+      "ip": "192.168.1.11",
+      "name": "Station_1",
+      "current": 0,
+      "configuredMaxCurrent": 24,
+      "tempMaxCurrent": 8,
+      "maxCurrent": 32,
+      "isConnected": true,
+      "isCharging": false,
+      "isProcessing": false,
+      "isVehiculeConnected": false,
+      "isAutomatic": true
+    }
+  ]
+}
+```
 ## /station/partage/set/config
 ## `POST` /station/update 
 ## `POST` /station/schedule/high/activate 
 ## `POST` /station/set/automatic
-## /station/control/stop
-## /station/control/start
+## `GET` /station/control/stop
+## `GET` /station/control/start
 ## `POST` /station/control/partage
