@@ -140,7 +140,7 @@ Example result:
 ## /station/get/schedule
 ## /station/partage/get/config
 ## /station/partage/set/config
-## /station/update `POST`
+## `POST` /station/update 
 ## `POST` /station/schedule/high/activate 
 ## `POST` /station/set/automatic
 ## /station/control/stop
