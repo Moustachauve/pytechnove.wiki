@@ -96,7 +96,32 @@ Example result:
 }
 ```
 
-## /station/network/list
+## `GET` /station/network/list
+Get a list of all available wifi access point that the station can detect, sorted by rssi.
+
+Example result:
+```
+{
+  "networks": [
+    {
+      "ssid": "Wifi_1",
+      "bssid": "00:00:00:00:00:00",
+      "rssi": -60
+    },
+    {
+      "ssid": "Wifi_2",
+      "bssid": "00:00:00:00:00:00",
+      "rssi": -75
+    },
+    {
+      "ssid": "Wifi_3",
+      "bssid": "00:00:00:00:00:00",
+      "rssi": -83
+    },
+    [...]
+  ]
+}
+```
 ## /station/get/schedule
 ## /station/partage/get/config
 ## /station/partage/set/config
