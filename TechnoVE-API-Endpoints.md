@@ -79,10 +79,25 @@ The stop timestamp will be 0 for the currently active session.
 ## `GET` /station/get/current/correcting/ratio
 Get the ratio set to correct the power measurement's accuracy.
 
+Example output:
+```jsonc
+{
+  "ratio": 0.95
+}
+```
+
 This probably has an equivalent POST method, but it has not been investigated yet.
 
 ## `GET` /station/get/ntp/server
 Get the NTP server address used.
+
+Example output:
+```jsonc
+{
+  "address": "pool.ntp.org",
+  "working": true
+}
+```
 
 This probably has an equivalent POST method, but it has not been investigated yet.
 
