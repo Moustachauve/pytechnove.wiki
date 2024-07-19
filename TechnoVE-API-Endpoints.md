@@ -86,7 +86,16 @@ Get the NTP server address used.
 
 This probably has an equivalent POST method, but it has not been investigated yet.
 
-## /station/network/get/logs
+## `GET` /station/network/get/logs
+Get some logs from the charging station.
+
+Example result:
+```
+{
+  "networkLogs": "Reconnection worked, connected to network : wifi_ssid(192.168.1.10)(18-7-2024 14h51);Deconnecte du reseau wifi_ssid(18-7-2024 13h24);Reconnection worked, connected to network : wifi_ssid(192.168.1.10)(17-7-2024 15h47);"
+}
+```
+
 ## /station/network/list
 ## /station/get/schedule
 ## /station/partage/get/config
