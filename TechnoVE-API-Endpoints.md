@@ -225,8 +225,6 @@ Request body:
 }
 ```
 
-## `POST` /station/update 
-## `POST` /station/schedule/high/activate 
 ## `POST` /station/set/automatic
 Enables or disables the automatic charging mode.
 
@@ -241,3 +239,63 @@ Request body:
 ```jsonc
 {" stationNumber": 1, "current":48.0}
 ```
+
+<details>
+
+<summary>Undocumented API endpoints</summary>
+
+These endpoints have not yet been documented. 
+
+### /station/action/logs
+### /station/action/status
+### /station/add/statistic
+### /station/charge/set/max
+### /station/clear/statistic
+### /station/connect
+### /station/control/force/recovery
+### /station/control/force/start
+### /station/control/force/stop
+### /station/control/force/suspension
+### /station/control/status
+### /station/delete/all/files
+### /station/get/errors
+### /station/get/network
+### /station/get/public/info
+### /station/history/logs
+### /station/id
+### /station/network/ack
+### /station/network/config
+### /station/network/get/fail
+### /station/network/refresh
+### /station/network/status
+### /station/partage/request/current
+### /station/partage/reset/config
+### /station/partage/start/charge
+### /station/partage/status
+### /station/partage/test
+### /station/ping
+### /station/reset/factory
+### /station/rfid/download
+### /station/rfid/get/ids
+### /station/rfid/publish
+### /station/schedule/high/activate
+### /station/schedule/high/add/period
+### /station/schedule/high/get/periods
+### /station/schedule/high/remove/period
+### /station/schedule/normal/activate
+### /station/schedule/normal/add/period
+### /station/schedule/normal/get/periods
+### /station/schedule/normal/remove/period
+### /station/select
+### /station/set/config
+### /station/set/current/correcting/ratio
+### /station/set/led
+### /station/set/name
+### /station/set/ntp/server
+### /station/set/time
+### /station/softreset
+### /station/statistic/test
+### /station/unselect
+### /station/update
+
+</details>
