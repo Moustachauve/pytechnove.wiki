@@ -240,11 +240,11 @@ Request body:
 {" stationNumber": 1, "current":48.0}
 ```
 
+# Undocumented API endpoints
+
 <details>
 
-<summary>Undocumented API endpoints</summary>
-
-These endpoints have not yet been documented. 
+<summary>These endpoints have not yet been documented.</summary>
 
 ### /station/action/logs
 ### /station/action/status
