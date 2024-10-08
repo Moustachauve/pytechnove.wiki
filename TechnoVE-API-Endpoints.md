@@ -39,6 +39,7 @@ This is a non exhaustive list of known statuses:
 - 65: unplugged
 - 66: plugged, waiting for the car
 - 67: charging
+- 72: grounding fault
 - 83: out of the activation period
 - 84: in high charge period
 
