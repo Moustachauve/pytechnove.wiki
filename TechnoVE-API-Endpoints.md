@@ -41,7 +41,7 @@ This is a non exhaustive list of known statuses:
 - 67: charging
 - 72: grounding fault
 - 83: out of the activation period
-- 84: in high charge period
+- 84: in high tariff period
 
 ## `GET` /station/get/statistic
 Gets a list of past charging statistics. It has detailed statistics for the last 3 months and monthly statistics for each years the station has been active.
@@ -139,7 +139,7 @@ Example result:
 }
 ```
 ## `GET` /station/get/schedule
-Gets details related to the configured schedule for high charge period and activation period.
+Gets details related to the configured schedule for high tariff period and activation period.
 
 Example output:
 ```jsonc
